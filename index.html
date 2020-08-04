@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Glitch</title>
+  <style>
+    body { background: #0f0f23; height: 100vh; display: flex; justify-content: center; align-items: center; margin: 0; color: #00ff9d; font-size: 4em; font-weight: bold; }
+    .glitch { position: relative; }
+    .glitch::before, .glitch::after { content: 'GLITCH'; position: absolute; top: 0; left: 0; width: 100%; clip-path: polygon(0 0, 100% 0, 100% 40%, 0 40%); animation: glitch 1s infinite; }
+    .glitch::before { color: #ff006e; left: 2px; animation-delay: 0.1s; }
+    .glitch::after { color: #8338ec; left: -2px; animation-delay: 0.2s; }
+    @keyframes glitch { 0%,100% { transform: translate(0); } 20% { transform: translate(-5px,5px); } 40% { transform: translate(5px,-5px); } }
+  </style>
+</head>
+<body>
+  <div class="glitch">GLITCH</div>
+</body>
+</html>
